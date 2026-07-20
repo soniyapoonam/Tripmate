@@ -1,0 +1,122 @@
+import type { ImagePrompt } from "@/content/types";
+
+export const IMAGE_PROMPTS: Record<string, ImagePrompt> = {
+  heroHome: {
+    id: "hero-home",
+    name: "Hero Premium Taxi Chandigarh",
+    fileName: "hero-premium-taxi-chandigarh.webp",
+    seoFileName: "hero-premium-taxi-chandigarh.webp",
+    resolution: "1920x1080",
+    promptId: "hero_01",
+    alt: "Premium taxi service from Chandigarh",
+    aspectRatio: "16:9",
+    prompt:
+      "Ultra-realistic cinematic photograph of a premium black Innova Crysta taxi on a winding Himalayan foothill road at golden hour, soft sunlight reflecting on clean glass, misty mountains in background, luxury travel mood, North India landscape, high dynamic range, shallow depth of field, professional color grading, photorealistic",
+    negativePrompt:
+      "cartoon, illustration, stock photo watermark, text overlay, blurry, low resolution, dirty vehicle, overcrowded, neon cyberpunk",
+  },
+  about: {
+    id: "about-team",
+    name: "About Driver Welcome",
+    fileName: "tripmate-professional-driver-welcome.webp",
+    seoFileName: "tripmate-professional-driver-welcome.webp",
+    resolution: "1600x1200",
+    promptId: "about_01",
+    alt: "Professional TripMate driver welcoming guests beside a pristine white sedan",
+    aspectRatio: "4:3",
+    prompt:
+      "Photorealistic image of a professional Indian chauffeur in formal attire opening the rear door of a clean white luxury sedan outside a modern hotel entrance, warm evening light, trustworthy premium travel brand feel, sharp detail, cinematic composition",
+    negativePrompt: "cartoon, dirty car, chaotic crowd, text, logo watermark, low quality",
+  },
+  servicesBanner: {
+    id: "services-banner",
+    name: "Services Banner",
+    fileName: "tripmate-airport-transfer-service.webp",
+    seoFileName: "tripmate-airport-transfer-service.webp",
+    resolution: "1920x1080",
+    promptId: "services_01",
+    alt: "TripMate airport transfer vehicle waiting at terminal pickup zone",
+    aspectRatio: "16:9",
+    prompt:
+      "Cinematic photo of a premium taxi waiting at an Indian airport arrivals curb, polished bodywork, soft dusk lighting, travelers with luggage, clean modern composition, luxury transfer atmosphere",
+    negativePrompt: "cartoon, cluttered, neon, watermark, text, distorted faces",
+  },
+  fleetBanner: {
+    id: "fleet-banner",
+    name: "Fleet Banner",
+    fileName: "tripmate-premium-taxi-fleet-lineup.webp",
+    seoFileName: "tripmate-premium-taxi-fleet-lineup.webp",
+    resolution: "1920x1080",
+    promptId: "fleet_01",
+    alt: "TripMate Travels fleet lineup of Dzire, Ertiga, Innova Crysta, Sedan and SUV",
+    aspectRatio: "16:9",
+    prompt:
+      "Ultra-realistic lineup of premium taxis including Maruti Dzire, Maruti Ertiga, Toyota Innova Crysta, sedan and SUV parked on polished asphalt with soft morning light, North India city skyline soft blur, luxury fleet photography, symmetrical composition",
+    negativePrompt: "cartoon, rusty cars, messy background, watermark, text",
+  },
+  destinationsBanner: {
+    id: "destinations-banner",
+    name: "Destinations Banner",
+    fileName: "tripmate-shimla-manali-road-trip.webp",
+    seoFileName: "tripmate-shimla-manali-road-trip.webp",
+    resolution: "1920x1080",
+    promptId: "destinations_01",
+    alt: "Scenic mountain road toward Shimla and Manali ideal for outstation taxi trips",
+    aspectRatio: "16:9",
+    prompt:
+      "Breathtaking photorealistic mountain highway in Himachal Pradesh with pine forests and soft fog, luxury SUV on the road, golden hour light, travel destination photography, ultra HD",
+    negativePrompt: "cartoon, oversaturated, watermark, people faces close-up, text",
+  },
+  toursBanner: {
+    id: "tours-banner",
+    name: "Tours Banner",
+    fileName: "tripmate-north-india-tour-package.webp",
+    seoFileName: "tripmate-north-india-tour-package.webp",
+    resolution: "1920x1080",
+    promptId: "tours_01",
+    alt: "Family enjoying a curated North India tour package with TripMate Travels",
+    aspectRatio: "16:9",
+    prompt:
+      "Cinematic travel photograph of a happy Indian family near a temple courtyard with a premium taxi waiting nearby, warm daylight, premium tour package vibe, natural expressions, photorealistic",
+    negativePrompt: "cartoon, stock smile exaggeration, watermark, text, blurry",
+  },
+  blogBanner: {
+    id: "blog-banner",
+    name: "Blog Banner",
+    fileName: "tripmate-travel-tips-blog-hero.webp",
+    seoFileName: "tripmate-travel-tips-blog-hero.webp",
+    resolution: "1920x1080",
+    promptId: "blog_01",
+    alt: "Notebook and map planning a North India taxi journey",
+    aspectRatio: "16:9",
+    prompt:
+      "Flat-lay style photorealistic travel planning scene with notebook, map of North India, car keys and coffee on wooden table, soft natural window light, editorial travel blog mood",
+    negativePrompt: "cartoon, messy clutter, watermark, unreadable text focus",
+  },
+  faqBanner: {
+    id: "faq-banner",
+    name: "FAQ Banner",
+    fileName: "tripmate-customer-support-help.webp",
+    seoFileName: "tripmate-customer-support-help.webp",
+    resolution: "1920x1080",
+    promptId: "faq_01",
+    alt: "Friendly TripMate support specialist assisting a traveler over phone",
+    aspectRatio: "16:9",
+    prompt:
+      "Photorealistic office scene of a customer support specialist with headset smiling while helping a traveler, soft daylight, modern clean workspace, trustworthy service brand mood",
+    negativePrompt: "cartoon, call center chaos, watermark, text overlays",
+  },
+  contactBanner: {
+    id: "contact-banner",
+    name: "Contact Banner",
+    fileName: "tripmate-contact-support-desk.webp",
+    seoFileName: "tripmate-contact-support-desk.webp",
+    resolution: "1920x1080",
+    promptId: "contact_01",
+    alt: "TripMate Travels contact and booking support desk",
+    aspectRatio: "16:9",
+    prompt:
+      "Premium travel company reception desk with warm lighting, subtle orange accent decor, phone and laptop ready for bookings, clean modern Indian hospitality interior, photorealistic",
+    negativePrompt: "cartoon, cluttered lobby, watermark, neon lights",
+  },
+};
